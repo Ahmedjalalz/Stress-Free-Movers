@@ -62,7 +62,7 @@ export default function TermsPage() {
                 of enquiry or survey.
               </li>
               <li>
-                <strong>Validity:</strong> Written quotations are valid for <strong>28 days</strong> from the date of issue unless
+                <strong>Validity:</strong> Written quotations are valid for <strong>5 days</strong> from the date of issue unless
                 otherwise stated.
               </li>
               <li>
@@ -201,18 +201,18 @@ export default function TermsPage() {
                 when moved assembled.
               </li>
               <li>
-                <strong>5-Day Damage Reporting Deadline:</strong> Any loss or damage caused during moving must be noted on moving
-                day where possible and reported to us in writing (with supporting photographs) at{" "}
+                <strong>Same-Day Damage Reporting Deadline:</strong> Any loss or damage caused during moving must be noted on
+                moving day and reported to us in writing (with supporting photographs) at{" "}
                 <a
                   href="mailto:contact@stressfreemoveltd.co.uk"
                   className="text-[#99773D] font-semibold hover:underline"
                 >
                   contact@stressfreemoveltd.co.uk
                 </a>{" "}
-                within <strong>5 days</strong> of delivery or completion.{" "}
+                on the <strong>same day</strong> as the move takes place.{" "}
                 <strong>
                   Stress Free Move Limited will not accept liability or be held responsible for any damage claims reported after
-                  this 5-day period.
+                  moving day.
                 </strong>
               </li>
             </ul>

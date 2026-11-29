@@ -12,7 +12,7 @@ export const faqs = [
   {
     question: "Are my belongings insured during the move?",
     answer:
-      "Yes. Every job is fully insured for transit and goods-in-storage cover, and our crews are trained in careful handling and protective wrapping. High-value or specialist items like pianos and antiques can be covered with dedicated protection — just mention them when you book. Please note that any loss or damage caused during moving must be reported in writing (with supporting photographs) within 5 days of delivery or completion.",
+      "Yes. Every job is fully insured for transit and goods-in-storage cover, and our crews are trained in careful handling and protective wrapping. High-value or specialist items like pianos and antiques can be covered with dedicated protection — just mention them when you book. Please note that any loss or damage caused during moving must be reported in writing (with supporting photographs) on the same day as the move takes place.",
   },
   {
     question: "How far in advance should I book?",
@@ -103,24 +103,24 @@ export default function FaqSection() {
           })}
         </div>
 
-        {/* 5-Day Damage Reporting Notice */}
+        {/* Same-Day Damage Reporting Notice */}
         <div className="mt-8 rounded-2xl bg-white border border-gold/40 p-5 sm:p-6 shadow-sm flex items-start gap-4">
           <div className="w-10 h-10 rounded-full bg-navy-900 text-gold flex items-center justify-center shrink-0 mt-0.5">
             <ShieldAlert className="w-5 h-5" />
           </div>
           <div className="text-sm sm:text-base text-muted leading-relaxed">
             <p className="font-bold text-navy-900 mb-1">
-              5-Day Damage Reporting Deadline
+              Same-Day Damage Reporting Deadline
             </p>
             <p>
-              Any loss or damage caused during moving must be noted on moving day where possible and reported to us in writing (with supporting photographs) at{" "}
+              Any loss or damage caused during moving must be noted on moving day and reported to us in writing (with supporting photographs) at{" "}
               <a
                 href="mailto:contact@stressfreemoveltd.co.uk"
                 className="text-gold font-semibold hover:underline"
               >
                 contact@stressfreemoveltd.co.uk
               </a>{" "}
-              within <strong>5 days</strong> of delivery or completion. Stress Free Move Limited will not accept liability or be held responsible for any damage claims reported after this 5-day period.{" "}
+              on the <strong>same day</strong> as the move takes place. Stress Free Move Limited will not accept liability or be held responsible for any damage claims reported after moving day.{" "}
               <Link
                 href="/terms-and-conditions"
                 className="text-navy-900 font-semibold underline hover:text-gold transition-colors"
