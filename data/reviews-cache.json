@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-11-22T19:05:00.000Z",
+  "lastSyncedAt": "2026-12-01T16:27:43.000Z",
   "getamover": {
     "score": "9.9",
     "reviewCount": 10,
@@ -118,11 +118,77 @@
     ]
   },
   "trustpilot": {
-    "score": "4.6",
-    "reviewCount": 22,
+    "score": "4.7",
+    "reviewCount": 28,
     "profileUrl": "https://uk.trustpilot.com/review/stressfreemoveltd.co.uk",
     "evaluateUrl": "https://uk.trustpilot.com/evaluate/stressfreemoveltd.co.uk",
     "reviews": [
+      {
+        "id": "tp-28-1",
+        "author": "Stina",
+        "headline": "Reformer move",
+        "date": "28 Nov 2026",
+        "rating": 5,
+        "ratingOutOf10": 10,
+        "text": "Amazing Guys! They moved a reformer up three flights of stairs and had to move it around a very difficult corner. They tried in all directions and they got it in. Very happy it got done well.",
+        "source": "Trustpilot",
+        "verified": true
+      },
+      {
+        "id": "tp-28-2",
+        "author": "Agnes Lee",
+        "headline": "Ali was very helpful and on time",
+        "date": "28 Nov 2026",
+        "rating": 5,
+        "ratingOutOf10": 10,
+        "text": "Ali was very helpful and on time. Great service. Definitely recommended.",
+        "source": "Trustpilot",
+        "verified": true
+      },
+      {
+        "id": "tp-27-1",
+        "author": "Consumer",
+        "headline": "Brilliant work from all guy’s -very…",
+        "date": "27 Nov 2026",
+        "rating": 5,
+        "ratingOutOf10": 10,
+        "text": "Brilliant work from all guy’s -very efficient and polite highly recommended !!!",
+        "source": "Trustpilot",
+        "verified": true
+      },
+      {
+        "id": "tp-27-2",
+        "author": "Del",
+        "headline": "Great service delivered by two guys",
+        "date": "27 Nov 2026",
+        "rating": 5,
+        "ratingOutOf10": 10,
+        "text": "Great service delivered by two guys - all moved in and furniture set up! Thanks so much!",
+        "source": "Trustpilot",
+        "verified": true
+      },
+      {
+        "id": "tp-26-1",
+        "author": "Alice Ball",
+        "headline": "Very efficient and friendly",
+        "date": "26 Nov 2026",
+        "rating": 5,
+        "ratingOutOf10": 10,
+        "text": "Very efficient and friendly",
+        "source": "Trustpilot",
+        "verified": true
+      },
+      {
+        "id": "tp-26-2",
+        "author": "alex",
+        "headline": "Very good and quick with great…",
+        "date": "26 Nov 2026",
+        "rating": 5,
+        "ratingOutOf10": 10,
+        "text": "Very good and quick with great dismantling and assembly. I highly recommend them!",
+        "source": "Trustpilot",
+        "verified": true
+      },
       {
         "id": "tp-1",
         "author": "Andrew Lishomwa",
