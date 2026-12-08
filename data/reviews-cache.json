@@ -1,5 +1,5 @@
 {
-  "lastSyncedAt": "2026-12-01T16:27:43.000Z",
+  "lastSyncedAt": "2026-12-08T11:20:47.000Z",
   "getamover": {
     "score": "9.9",
     "reviewCount": 10,
@@ -118,11 +118,77 @@
     ]
   },
   "trustpilot": {
-    "score": "4.7",
-    "reviewCount": 28,
+    "score": "4.6",
+    "reviewCount": 33,
     "profileUrl": "https://uk.trustpilot.com/review/stressfreemoveltd.co.uk",
     "evaluateUrl": "https://uk.trustpilot.com/evaluate/stressfreemoveltd.co.uk",
     "reviews": [
+      {
+        "id": "tp-2026-12-06-1",
+        "author": "Sergio",
+        "headline": "Outstanding",
+        "date": "6 Dec 2026",
+        "rating": 5,
+        "ratingOutOf10": 10,
+        "text": "Outstanding! Very good pricing! On time. Quick removals! Will do again!",
+        "source": "Trustpilot",
+        "verified": true
+      },
+      {
+        "id": "tp-2026-12-06-2",
+        "author": "A M",
+        "headline": "Stay away! TERRIBLE",
+        "date": "6 Dec 2026",
+        "rating": 1,
+        "ratingOutOf10": 2,
+        "text": "Stay away!! If you care about your walls and your belongings, do not—under any circumstances—call them. They scratched and damaged the entire wall along the staircase, from the first floor all the way down to the ground floor—even tearing off a chunk of the wall. The two individuals who did the work were completely dishonest; it would have been impossible for them not to notice the extent of the damage they were causing at the time. I took a long time to get back to them to have the damage assessed—that was my mistake, fair enough. No refund is possible—but it doesn't matter; the damage is done. Run away, run away, run away. There are plenty of other companies that will treat you with respect.",
+        "source": "Trustpilot",
+        "verified": true
+      },
+      {
+        "id": "tp-2026-12-06-3",
+        "author": "Consumer",
+        "headline": "Very good service",
+        "date": "6 Dec 2026",
+        "rating": 5,
+        "ratingOutOf10": 10,
+        "text": "Very good service , communication was great and price very very reasonable . Spot on. Thanks for your professional work.",
+        "source": "Trustpilot",
+        "verified": true
+      },
+      {
+        "id": "tp-2026-12-05-1",
+        "author": "Yayan",
+        "headline": "Zia Khan & Azeem Khan very helpful and…",
+        "date": "5 Dec 2026",
+        "rating": 5,
+        "ratingOutOf10": 10,
+        "text": "Zia Khan & Azeem Khan very helpful and best service. Thank you so much for Moving our stuff safe and clean.",
+        "source": "Trustpilot",
+        "verified": true
+      },
+      {
+        "id": "tp-2026-12-05-2",
+        "author": "Aleeja",
+        "headline": "10/10- Perfect experience",
+        "date": "5 Dec 2026",
+        "rating": 5,
+        "ratingOutOf10": 10,
+        "text": "10/10- Perfect experience. Absolutely recommend. Fantastic company and great people- completely stress free. I moved from Kingston to Bridgend, 170miles and it was handled with care. They are such a fantastic company with such knowledge. Best price, best experience. Thank you Stress Free Move LTD!",
+        "source": "Trustpilot",
+        "verified": true
+      },
+      {
+        "id": "tp-2026-12-04-1",
+        "author": "Fidel",
+        "headline": "Great service",
+        "date": "4 Dec 2026",
+        "rating": 5,
+        "ratingOutOf10": 10,
+        "text": "Great service, very responsive and reliable. Would use again",
+        "source": "Trustpilot",
+        "verified": true
+      },
       {
         "id": "tp-28-1",
         "author": "Stina",
